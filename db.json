@@ -1,0 +1,206 @@
+{
+  "tickets": [
+    {
+      "id": "TCK-1753315889122-652",
+      "name": "Cathy Cohn",
+      "email": "cathy.cohn@rhombuspower.com",
+      "inquiry": "Testing out this form... 12345",
+      "dateRequested": "2025-07-25",
+      "additionalContext": "",
+      "status": "Closed",
+      "createdAt": "2025-07-24T00:11:29.122Z",
+      "updatedAt": "2025-07-24T17:49:31.346Z",
+      "adminNotes": [
+        {
+          "id": "1753379371346",
+          "text": "resolved and followed up with user.",
+          "adminUser": "Helpdesk Support",
+          "createdAt": "2025-07-24T17:49:31.346Z"
+        }
+      ],
+      "assignedTo": "helpdesk",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-24T17:32:39.868Z"
+    },
+    {
+      "id": "TCK-1753329565435-894",
+      "name": "Cathy Cohn",
+      "email": "cathy.cohn@rhombuspower.com",
+      "inquiry": "What are the top 3 locations in the South China Sea with military activity this month?",
+      "dateRequested": "2025-07-25",
+      "additionalContext": "Please provide short bullet points",
+      "status": "Open",
+      "createdAt": "2025-07-24T03:59:25.436Z",
+      "updatedAt": "2025-07-24T17:32:36.649Z",
+      "adminNotes": [],
+      "assignedTo": "intel",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-24T17:32:36.649Z"
+    },
+    {
+      "id": "TCK-1753375266083-672",
+      "name": "Cathy Cohn",
+      "email": "cathy.cohn@rhombuspower.com",
+      "inquiry": "What bases are most highly correlated with Taiwan and what is their radius?",
+      "dateRequested": "2025-07-25",
+      "additionalContext": "Please provide a short bulleted list",
+      "status": "In Progress",
+      "createdAt": "2025-07-24T16:41:06.083Z",
+      "updatedAt": "2025-07-24T17:34:00.865Z",
+      "adminNotes": [
+        {
+          "id": "1753378440865",
+          "text": "Testing adding note here.",
+          "adminUser": "Intel Team",
+          "createdAt": "2025-07-24T17:34:00.865Z"
+        }
+      ],
+      "assignedTo": "intel",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-24T17:32:32.135Z"
+    },
+    {
+      "id": "AAI-001001",
+      "name": "Cathy Cohn",
+      "email": "cathy.cohn@rhombuspower.com",
+      "inquiry": "Testing new ticketing service 12345",
+      "dateRequested": "2025-08-01",
+      "additionalContext": "",
+      "status": "Open",
+      "assignedTo": "helpdesk",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-24T17:59:58.113Z",
+      "createdAt": "2025-07-24T17:44:00.000Z",
+      "updatedAt": "2025-07-29T17:48:50.737Z",
+      "adminNotes": [
+        {
+          "id": "1753811330737",
+          "text": "This is a dumb request",
+          "adminUser": "Admin User",
+          "createdAt": "2025-07-29T17:48:50.737Z"
+        }
+      ]
+    },
+    {
+      "id": "AAI-001002",
+      "name": "Cathy Cohn",
+      "email": "cathy.cohn@rhombuspower.com",
+      "inquiry": "Testing ticketing service one more time!",
+      "dateRequested": "2025-08-02",
+      "additionalContext": "",
+      "status": "In Progress",
+      "assignedTo": "intel",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-24T17:59:49.371Z",
+      "createdAt": "2025-07-24T17:44:25.480Z",
+      "updatedAt": "2025-07-25T22:32:39.654Z",
+      "adminNotes": [],
+      "dueDate": "2025-07-26",
+      "priority": "P3"
+    },
+    {
+      "id": "AAI-25070001",
+      "name": "Cathy Cohn",
+      "email": "cathy.cohn@rhombuspower.com",
+      "inquiry": "Testing new ticketing numbering",
+      "dateRequested": "2025-08-10",
+      "additionalContext": "",
+      "status": "Resolved",
+      "assignedTo": "intel",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-25T22:47:20.737Z",
+      "createdAt": "2025-07-24T18:22:56.296Z",
+      "updatedAt": "2025-07-29T17:49:17.613Z",
+      "adminNotes": [],
+      "priority": "P2",
+      "dueDate": "2025-07-25"
+    },
+    {
+      "id": "AAI-25070002",
+      "name": "Jon Baham",
+      "email": "jon.baham@rhombuspower.com",
+      "inquiry": "Update 12000 locations in one week please. And also make sure they are actually good and someone smart QCs...",
+      "dateRequested": "2025-09-01",
+      "additionalContext": "",
+      "status": "Resolved",
+      "assignedTo": "intel",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-24T20:16:36.704Z",
+      "createdAt": "2025-07-24T20:16:10.470Z",
+      "updatedAt": "2025-07-25T22:26:36.027Z",
+      "adminNotes": [
+        {
+          "id": "1753388213382",
+          "text": "They will be just OK don't ask for too much JB",
+          "adminUser": "Admin User",
+          "createdAt": "2025-07-24T20:16:53.382Z"
+        },
+        {
+          "id": "1753388269426",
+          "text": "Responded to customer via email, closing ticket.",
+          "adminUser": "Intel Team",
+          "createdAt": "2025-07-24T20:17:49.426Z"
+        }
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "AAI-25070003",
+      "name": "Ellen Chapin",
+      "email": "ellen.chapin@rhombuspower.com",
+      "inquiry": "Someone develop Artemis PLEAZZZZE",
+      "dateRequested": "2025-07-29",
+      "additionalContext": "",
+      "status": "In Progress",
+      "priority": "P0",
+      "dueDate": "2025-09-30",
+      "assignedTo": "intel",
+      "assignedBy": "admin",
+      "assignedAt": "2025-07-28T20:17:50.497Z",
+      "createdAt": "2025-07-28T20:17:22.000Z",
+      "updatedAt": "2025-07-28T20:18:13.088Z",
+      "adminNotes": [
+        {
+          "id": "1753733893088",
+          "text": "Ke",
+          "adminUser": "Admin User",
+          "createdAt": "2025-07-28T20:18:13.088Z"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "role": "admin",
+      "displayName": "Admin User",
+      "canAssignTickets": true,
+      "canViewAllTickets": true,
+      "isLoggedIn": false
+    },
+    {
+      "id": "intel",
+      "username": "intel",
+      "role": "intel",
+      "displayName": "Intel Team",
+      "canAssignTickets": false,
+      "canViewAllTickets": false,
+      "isLoggedIn": false
+    },
+    {
+      "id": "helpdesk",
+      "username": "helpdesk",
+      "role": "helpdesk",
+      "displayName": "Helpdesk Support",
+      "canAssignTickets": false,
+      "canViewAllTickets": false,
+      "isLoggedIn": false
+    }
+  ],
+  "session": {
+    "currentUser": null,
+    "isLoggedIn": false,
+    "loginTime": null
+  }
+}
